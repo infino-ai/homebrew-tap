@@ -1,25 +1,25 @@
 class InfinoCli < Formula
   desc "Command-line interface for infino: SQL, full-text, and vector search over object storage."
   homepage "https://github.com/infino-ai/infino-cli"
-  version "0.2.5"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.2.5/infino-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "c9d1494d2e9adc6bfcff1f4c29bd04657133656391808a99fe51c70c1d23a7f3"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.3.0/infino-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "dc5e98bf969b2c9d2ddad7c078f8e43e9d1a8e6b43e118a6fc49f85e040551a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.2.5/infino-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "02d1b0c854a7affefecfd9ff3e810e81d537ab357e47f19d9e24098862511f68"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.3.0/infino-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "e3930b750ba7a8066a5b9a0e4973c45b7b952c682ff4ae0f2a7923b28870ed8a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.2.5/infino-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "244bf9273f7ecb48b320281844f4cfd1ac1706c6f3702f74853d64c92c6ebed2"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.3.0/infino-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "89ca9e6ba75ec6d8f438b753d5a1814261fc9ad71deac54b759f5160418885aa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.2.5/infino-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "04c05168c0cd2e72988818a03360e0a816222d8662fad87436b6e3c3488dee9c"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.3.0/infino-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "07769244fc0722faeb99f44d479fdeb1b05ed2f39bd930b3ca2eb788b45c565a"
     end
   end
   license "Apache-2.0"
@@ -47,10 +47,18 @@ class InfinoCli < Formula
   end
 
   def install
-    bin.install "infino" if OS.mac? && Hardware::CPU.arm?
-    bin.install "infino" if OS.mac? && Hardware::CPU.intel?
-    bin.install "infino" if OS.linux? && Hardware::CPU.arm?
-    bin.install "infino" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "infino"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "infino"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "infino"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "infino"
+    end
 
     install_binary_aliases!
 
