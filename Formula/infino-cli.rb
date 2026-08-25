@@ -1,25 +1,25 @@
 class InfinoCli < Formula
   desc "Command-line interface for infino: SQL, full-text, and vector search over object storage."
   homepage "https://github.com/infino-ai/infino-cli"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.4.0/infino-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "faace6ec72b576a09dd2b1c0fd129f4e53f3cf4026b5cafe466e6a049211d7d8"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.5.0/infino-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "46b9aaecefa31e3a115199d810d3568f0abcd3de169d99901853e2ca69aad9e2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.4.0/infino-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "adae1ba15a7d023553dea2e09f1509eb755856ec1fe52c51f1b2411fc38e1c2c"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.5.0/infino-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "8edc45af9fe3758b3e9e013e1c593a909889df47a4a916a51496dac7733eb58e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.4.0/infino-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d5ace65a117d62840d5d6409bb0a782dacdabefebf38a29f4106d4c5ee08bfd3"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.5.0/infino-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e31a025903209f15ef8cbecc9bdc1ebc2aaae289c1b42da40d7b31993c325d32"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/infino-ai/infino-cli/releases/download/v0.4.0/infino-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0bae04fb02ba7f19b852cc811be18b361e14d62cafa253f603f9c12af57e2da5"
+      url "https://github.com/infino-ai/infino-cli/releases/download/v0.5.0/infino-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "eb580eef198ea1f4562dd077ff3b64152e8725dc0ecf47daba758d0a8f49bc46"
     end
   end
   license "Apache-2.0"
